@@ -41,6 +41,19 @@ class RegisterController extends Controller
     }
 
     /**
+     * Public registration is disabled: every user is an administrator.
+     */
+    public function showRegistrationForm()
+    {
+        abort(404);
+    }
+
+    public function register(\Illuminate\Http\Request $request)
+    {
+        abort(404);
+    }
+
+    /**
      * Get a validator for an incoming registration request.
      *
      * @param  array  $data
